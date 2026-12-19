@@ -8,7 +8,7 @@
 
 *I enjoy turning ideas into useful software and learning by building.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-ephraintessema--lgtm-111111?style=flat-square&logo=github&logoColor=B7F000)](https://github.com/ephraintessema-lgtm)
+[![GitHub](https://img.shields.io/badge/GitHub-ephraimtessema--lgtm-111111?style=flat-square&logo=github&logoColor=B7F000)](https://github.com/ephraimtessema-lgtm)
 
 </div>
 
